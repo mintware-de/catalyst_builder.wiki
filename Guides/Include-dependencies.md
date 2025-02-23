@@ -1,6 +1,4 @@
----
-title: Include services from dependencies
----
+# Include services from dependencies
 
 By default, the builder includes only services from the root package.
 If you've dependencies that provides decorated services (`@Service`) you need to set `includePackageDependencies` to

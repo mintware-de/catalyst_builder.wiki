@@ -1,6 +1,4 @@
----
-title: Exposing services for abstractions
----
+# Exposing services for abstractions
 
 You can expose the service with another type in the service provider. This is useful if you want to depend on an
 interface instead of an implementation.

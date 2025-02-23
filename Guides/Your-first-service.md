@@ -1,7 +1,3 @@
----
-title: Your first service
----
-
 Decorate your services with `@Service`:
 
 ```dart

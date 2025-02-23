@@ -1,7 +1,3 @@
----
-title: Service lifetime
----
-
 You can specify the lifetime of the service in the annotation.
 
 ```dart

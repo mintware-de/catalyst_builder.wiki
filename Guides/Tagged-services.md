@@ -1,8 +1,3 @@
----
-title: Tagged services
-version: '>v2.3.0'
----
-
 You can tag services using the `tags` property on the `Service` annotation. This is useful if you need to group services
 and load all services with a certain tag at once.
 

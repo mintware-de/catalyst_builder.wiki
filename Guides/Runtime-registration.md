@@ -1,7 +1,4 @@
----
-title: Service registration at runtime
-version: '>v2.1.0'
----
+# Service registration at runtime
 
 Sometimes you need to register services at runtime. For this, you can use the `register` method:
 

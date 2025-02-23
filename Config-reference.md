@@ -1,7 +1,3 @@
----
-title: Config reference
----
-
 Some parts of the builder can be configured by adding a `catalyst_builder` section to the `pubspec.yaml`
 
 ```yaml

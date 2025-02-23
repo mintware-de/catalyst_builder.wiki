@@ -1,7 +1,3 @@
----
-title: Parameters
----
-
 The service provider will try to lookup values for non-existent services in the parameters map. By default, the lookup
 is done based on the name of the parameter. For example:
 

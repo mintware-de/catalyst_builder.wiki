@@ -1,7 +1,3 @@
----
-title: Installation
----
-
 Follow the steps described on [pub.dev](https://pub.dev/packages/catalyst_builder/install).
 
 Add this to your pubspec.yaml and run `pub get` or `flutter pub get`:

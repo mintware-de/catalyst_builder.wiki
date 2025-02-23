@@ -1,7 +1,4 @@
----
-title: Sub providers with additional services
-version: '>v2.2.0'
----
+# Sub providers with additional services
 
 In some cases, you want to register services or parameters only for a specific service.
 The services or parameters should not be placed inside the global service provider.

@@ -1,7 +1,3 @@
----
-title: Preloading services
----
-
 By default, a service will be instantiated when it's requested. In some cases you need to create an instance after
 booting the service provider. For example a database connection or a background service that checks the connectivity.
 
