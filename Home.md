@@ -6,7 +6,6 @@ The project is made of two packages, [catalyst_builder](https://pub.dev/packages
 
 # Installation & Setup
 - [Installation](Installation)
-- [Config reference](Config-reference)
 
 # Guides
 - [Your first service](Your-first-service)
