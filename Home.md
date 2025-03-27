@@ -20,5 +20,6 @@ The project is made of two packages, [catalyst_builder](https://pub.dev/packages
 - [Include services from dependencies](Include-dependencies)
 
 # Upgrading
+- [Upgrade to v5](v5)
 - [Upgrade to v4](v4)
 - [Upgrade to v3](v3)
