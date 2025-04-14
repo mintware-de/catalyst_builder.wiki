@@ -5,15 +5,15 @@ Decorate your services with `@Service`:
 class MyService {}
 ```
 
-Decorate in your entry point file any top level symbol with `@GenerateServiceProvider`:
+Decorate in your entry point file one top level symbol with `@GenerateServiceProviderPlugin`:
 
 ```dart
 // my_entrypoint.dart
 
-import 'package:catalyst_builder/catalyst_builder.dart';
+import 'package:catalyst_builder_contracts/catalyst_builder_contracts.dart';
 
-@GenerateServiceProvider(
-  providerClassName: 'ExampleProvider', // Enter a name that is used for the service provider class
+@GenerateServiceProviderPlugin(
+  pluginClassName: 'ExampleProviderPlugin', // Enter a name that is used for the service provider class
 )
 void main() {
   // ...
@@ -24,18 +24,19 @@ Then run `pub run build_runner build` or `flutter pub run build_runner build`. <
 You can also run `pub run build_runner watch` or `flutter pub run build_runner watch` to update the provider
 automatically as you perform changes.
 
-You should see a new file `*.catalyst_builder.g.dart` after the build. Import it to use the service provider.
+You should see a new file `*.catalyst_builder.plugin.g.dart` after the build. Import it to use the service provider.
 
 ```dart
 // my_entrypoint.dart
 
 // Import the service provider 
-import 'my_entrypoint.catalyst_builder.g.dart';
+import 'my_entrypoint.catalyst_builder.plugin.g.dart';
 
 @GenerateServiceProvider()
 void main() {
   // Create a new instance of the service provider
-  var provider = DefaultServiceProvider();
+  var provider = ServiceContainer();
+  provider.useExampleProviderPlugin();
 
   // Boot it to wire services
   provider.boot();

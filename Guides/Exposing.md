@@ -33,7 +33,7 @@ class CoolChatProvider implements ChatProvider {
 }
 
 void main() {
-  var provider = DefaultServiceProvider();
+  var provider = ServiceContainer();
 
   var chatService = provider.resolve<ChatProvider>();
 

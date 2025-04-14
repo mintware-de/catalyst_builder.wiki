@@ -2,7 +2,10 @@ Catalyst Builder is a dependency injection provider builder for both, Dart and F
 injection is almost done automatically. You only have to decorate your services with `@Service` and the build_runner
 will create a service provider for you.
 
-The project is made of two packages, [catalyst_builder](https://pub.dev/packages/catalyst_builder) (code generator) and [catalyst_builder_contracts](https://pub.dev/packages/catalyst_builder_contracts) (annotations, interfaces, etc.)
+The project is made of three packages:
+- [catalyst_builder](https://pub.dev/packages/catalyst_builder) (code generator),
+- [catalyst_builder_container](https://pub.dev/packages/catalyst_builder_container) (service container) and
+- [catalyst_builder_contracts](https://pub.dev/packages/catalyst_builder_contracts) (annotations, interfaces, etc.)
 
 # Installation & Setup
 - [Installation](Installation)
