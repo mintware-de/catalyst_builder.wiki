@@ -1,10 +1,14 @@
-Follow the steps described on [pub.dev](https://pub.dev/packages/catalyst_builder/install).
+What you need to install depends on whether you are building an app that requires a DI container or whether you want 
+to create a plugin for the service container.
 
-Add this to your pubspec.yaml and run `pub get` or `flutter pub get`:
-
-```yaml
-dev_dependencies:
-  build_runner: ^2.2.0
+For both, app and plugin development:
+```bash
+dart pub add dev:build_runner            # Dart build runner for code generation
+dart pub add dev:catalyst_builder        # The code generator for the service container plugin
+dart pub add catalyst_builder_contracts  # The contracts package that contains annotations like @Service
 ```
 
-Don't forget to exclude the `.catalyst_builder_cache` directory from VCS.
+For app development you additionally need the container
+```bash
+dart pub add catalyst_builder_container  # The container itself
+```
