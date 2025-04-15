@@ -4,13 +4,13 @@ Sometimes you need to register services at runtime. For this, you can use the `r
 
 ```dart
 void main() {
-  var provider = ExampleProvider();
+  var container = ServiceContainer();
 
-  provider.register(
-        (provider) => MySelfRegisteredService(provider.resolve()),
+  container.register(
+        (container) => MySelfRegisteredService(container.resolve()),
   );
 
-  var selfRegistered = provider.resolve<MySelfRegisteredService>();
+  var selfRegistered = container.resolve<MySelfRegisteredService>();
   selfRegistered.sayHello();
 }
 ```

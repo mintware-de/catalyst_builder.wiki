@@ -1,6 +1,6 @@
 # Exposing services for abstractions
 
-You can expose the service with another type in the service provider. This is useful if you want to depend on an
+You can expose the service with another type in the service container. This is useful if you want to depend on an
 interface instead of an implementation.
 
 ```dart
@@ -33,9 +33,9 @@ class CoolChatProvider implements ChatProvider {
 }
 
 void main() {
-  var provider = ServiceContainer();
+  var container = ServiceContainer();
 
-  var chatService = provider.resolve<ChatProvider>();
+  var chatService = container.resolve<ChatProvider>();
 
   print(chatService is CoolChatProvider); // true
   print(chatService.transport is ConsoleTransport); // true

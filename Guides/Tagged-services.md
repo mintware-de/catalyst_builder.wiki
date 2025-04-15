@@ -9,19 +9,19 @@ class MyService1 {}
 class MyService2 {}
 
 void main() {
-  var provider = ExampleProvider();
-  provider.boot();
+  var container = ServiceContainer();
+  container.boot();
 
-  var groupTagServices = provider.resolveByTag(#groupTag);
+  var groupTagServices = container.resolveByTag(#groupTag);
   // groupTagServices = [MyService1, MyService2]
 
-  var anotherTagServices = provider.resolveByTag(#anotherTag);
+  var anotherTagServices = container.resolveByTag(#anotherTag);
   // anotherTagServices = [MyService1]
 
-  var anotherDifferentTagServices = provider.resolveByTag(#anotherDifferentTag);
+  var anotherDifferentTagServices = container.resolveByTag(#anotherDifferentTag);
   // anotherDifferentTag = [MyService2]
 
-  var nonExistingTagServices = provider.resolveByTag(#nonExistingTag);
+  var nonExistingTagServices = container.resolveByTag(#nonExistingTag);
   // servicesWithUnknownTag = []
 }
 

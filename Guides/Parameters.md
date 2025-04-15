@@ -1,4 +1,4 @@
-The service provider will try to lookup values for non-existent services in the parameters map. By default, the lookup
+The service container will try to lookup values for non-existent services in the parameters map. By default, the lookup
 is done based on the name of the parameter. For example:
 
 ```dart
@@ -10,11 +10,11 @@ class MyService {
 }
 
 void main() {
-  ServiceProvider provider;
-  provider['username'] = 'Test';
-  provider.boot();
+  final container = ServiceContainer();
+  container['username'] = 'Test';
+  container.boot();
 
-  var myService = provider.resolve<MyService>();
+  var myService = container.resolve<MyService>();
 
   print(myService.username); // Test 
 }
@@ -34,11 +34,11 @@ class MyService {
 }
 
 void main() {
-  ServiceProvider provider;
-  provider['senderUserName'] = 'Test 2';
-  provider.boot();
+  final container = ServiceContainer();
+  container['senderUserName'] = 'Test 2';
+  container.boot();
 
-  var myService = provider.resolve<MyService>();
+  var myService = container.resolve<MyService>();
 
   print(myService.username); // Test 2 
 }

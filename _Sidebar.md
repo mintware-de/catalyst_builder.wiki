@@ -2,6 +2,7 @@
 - [Installation](Installation)
 
 # Guides
+- [Configure your project](Configure-your-project)
 - [Your first service](Your-first-service)
 - [Service lifetime](Service-lifetime)
 - [Exposing services for abstractions](Exposing)
@@ -9,9 +10,8 @@
 - [Parameters](Parameters)
 - [Service maps](Service-maps)
 - [Service registration at runtime](Runtime-registration)
-- [Sub providers with additional services](Sub-providers)
+- [Sub containers with additional services](Sub-containers)
 - [Tagged services](Tagged-services)
-- [Include services from dependencies](Include-dependencies)
 
 # Upgrading
 - [Upgrade to v5](v5)

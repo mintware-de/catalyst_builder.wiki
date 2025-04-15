@@ -4,13 +4,13 @@ will create a service provider for you.
 
 The project is made of three packages:
 - [catalyst_builder](https://pub.dev/packages/catalyst_builder) (code generator),
-- [catalyst_builder_container](https://pub.dev/packages/catalyst_builder_container) (service container) and
 - [catalyst_builder_contracts](https://pub.dev/packages/catalyst_builder_contracts) (annotations, interfaces, etc.)
 
 # Installation & Setup
 - [Installation](Installation)
 
 # Guides
+- [Configure your project](Configure-your-project)
 - [Your first service](Your-first-service)
 - [Service lifetime](Service-lifetime)
 - [Exposing services for abstractions](Exposing)
@@ -18,9 +18,8 @@ The project is made of three packages:
 - [Parameters](Parameters)
 - [Service maps](Service-maps)
 - [Service registration at runtime](Runtime-registration)
-- [Sub providers with additional services](Sub-providers)
+- [Sub containers with additional services](Sub-containers)
 - [Tagged services](Tagged-services)
-- [Include services from dependencies](Include-dependencies)
 
 # Upgrading
 - [Upgrade to v5](v5)

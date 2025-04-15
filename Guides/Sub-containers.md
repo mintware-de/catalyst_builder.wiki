@@ -1,15 +1,15 @@
-# Sub providers with additional services
+# Sub containers with additional services
 
 In some cases, you want to register services or parameters only for a specific service.
-The services or parameters should not be placed inside the global service provider.
+The services or parameters should not be placed inside the global service container.
 To solve this problem, you can use the `enhance` method, which accepts an array of additional services and
-a map of additional parameters. These are only available in the returned ServiceProvider.
+a map of additional parameters. These are only available in the returned ServiceContainer.
 
 ```dart
 void main() {
-  var provider = ExampleProvider();
+  var container = ServiceContainer();
 
-  var newProvider = provider.enhance(
+  var newContainer = container.enhance(
     parameters: {
       'foo': 'overwritten',
     },
@@ -23,7 +23,7 @@ void main() {
     ],
   );
 
-  var mySvc = newProvider.resolve<SelfRegisteredService>();
+  var mySvc = newContainer.resolve<SelfRegisteredService>();
   expect(mySvc.foo, equals('overwritten'));
 }
 ```

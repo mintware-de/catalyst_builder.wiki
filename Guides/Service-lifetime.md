@@ -12,7 +12,7 @@ class SingletonService {}
 class TransientService {}
 ```
 
-| Lifetime  | Description                                                                      |
-|-----------|----------------------------------------------------------------------------------|
-| Singleton | The instance is stored in the provider. You'll always receive the same instance. | 
-| Transient | Everytime you call `resolve` or `tryResolve` you'll receive a fresh instance.    |
+| Lifetime  | Description                                                                       |
+|-----------|-----------------------------------------------------------------------------------|
+| Singleton | The instance is stored in the container. You'll always receive the same instance. | 
+| Transient | Everytime you call `resolve` or `tryResolve` you'll receive a fresh instance.     |
