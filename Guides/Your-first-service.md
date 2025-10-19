@@ -1,50 +1,68 @@
-Decorate your services with `@Service`:
+A service container is useless without services. In the [quickstart](Quickstart-App) you created the following minimal example to set up
+the service container.
+
+As you can see, there is the `MainApp` class that is initialized in the `runApp` call.
 
 ```dart
-@Service()
-class MyService {}
-```
-
-Decorate in your entry point file one top level symbol with `@GenerateServiceContainerPlugin`:
-
-```dart
-// my_entrypoint.dart
-
+import 'package:catalyst_builder/catalyst_builder.dart';
 import 'package:catalyst_builder_contracts/catalyst_builder_contracts.dart';
+import 'package:catalyst_builder_demo/main.catalyst_builder.plugin.g.dart';
+import 'package:flutter/material.dart';
 
-@GenerateServiceContainerPlugin(
-  pluginClassName: 'ExampleContainerPlugin', // Enter a name that is used for the service container class
-)
+@GenerateServiceContainerPlugin(pluginClassName: 'AppPlugin')
 void main() {
+  final container = ServiceContainer();
+  container.useAppPlugin();
+  container.boot();
+
+  runApp(const MainApp());
+}
+
+class MainApp extends StatelessWidget {
+  const MainApp({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return const MaterialApp(
+      home: Scaffold(body: Center(child: Text('Hello World!'))),
+    );
+  }
+}
+
+```
+In this guide, you will learn how to register the `MainApp` as a service and load it from the container instead of initializing it by yourself.
+
+## Service registration
+
+To mark classes for registration as services, you need to decorate them with `@Service`.
+So in the code above you have to add it to `MainApp`:
+
+```dart
+@Service() // Add this annotation
+class MainApp extends StatelessWidget {
   // ...
 }
 ```
 
-Then run `pub run build_runner build` or `flutter pub run build_runner build`. <br>
-You can also run `pub run build_runner watch` or `flutter pub run build_runner watch` to update the container
-automatically as you perform changes.
+After that, you need to run `dart run build_runner build` to update the service container plugin.
+That's all! The widget is now registered as a service inside the container.
 
-You should see a new file `*.catalyst_builder.plugin.g.dart` after the build. Import it to use the service container.
+## Service resolving
+
+Now you need to load the instance from the service container instead of initializing it by yourself.
+To do this, just use the `resolve<T>()` method of the service container.
 
 ```dart
-// my_entrypoint.dart
+// ...
 
-// Import the service container 
-import 'my_entrypoint.catalyst_builder.plugin.g.dart';
-
-@GenerateServiceContainer()
 void main() {
-  // Create a new instance of the service container
-  var container = ServiceContainer();
-  container.useExampleContainerPlugin();
-
-  // Boot it to wire services
+  final container = ServiceContainer();
+  container.useAppPlugin();
   container.boot();
 
-  // Resolve a service.
-  var myService1 = container.resolve<MyService>();
-
-  // Inferred types are also supported
-  MyService myService2 = container.resolve();
+  // Resolve the instance from the service container
+  runApp(container.resolve<MainApp>());
 }
+
+// ...
 ```
