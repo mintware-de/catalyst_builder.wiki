@@ -26,6 +26,17 @@ import 'package:flutter/material.dart';
 void main() {
   runApp(const MainApp());
 }
+
+class MainApp extends StatelessWidget {
+  const MainApp({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return const MaterialApp(
+      home: Scaffold(body: Center(child: Text('Hello World!'))),
+    );
+  }
+}
 ```
 
 ## 3. Generate the plugin
@@ -60,6 +71,8 @@ void main() {
 
   runApp(const MainApp());
 }
+
+// ...
 ```
 
 Your project is now ready to use the service container. Head over to [Your first service](Your-first-service.md)
