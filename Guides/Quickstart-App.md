@@ -75,5 +75,5 @@ void main() {
 // ...
 ```
 
-Your project is now ready to use the service container. Head over to [Your first service](Your-first-service.md)
+Your project is now ready to use the service container. Head over to [Your first service](Your-first-service)
 to learn more about service registration and loading.
