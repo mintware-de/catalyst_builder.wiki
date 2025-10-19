@@ -1,8 +1,5 @@
-# Installation & Setup
-- [Installation](Installation)
-
 # Guides
-- [Configure your project](Configure-your-project)
+- [Quickstart](Quickstart-App)
 - [Your first service](Your-first-service)
 - [Service lifetime](Service-lifetime)
 - [Exposing services for abstractions](Exposing)
@@ -14,6 +11,7 @@
 - [Tagged services](Tagged-services)
 
 # Upgrading
+- [Upgrade to v6](v6)
 - [Upgrade to v5](v5)
 - [Upgrade to v4](v4)
 - [Upgrade to v3](v3)
