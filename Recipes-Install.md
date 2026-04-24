@@ -26,8 +26,8 @@ container.use<pluginName>();
 // Boot the container
 container.boot();
 ```
-7. Run `dart analyze` to check if everything is ok
-8. Run `dart run build_runner build` to build the service container
+7. Run `dart run build_runner build` to build the service container
+8. Run `dart analyze` to check if everything is ok
 9. Ask the user if he wants to .gitignore the generated service container file (
    `<entrypointFile>.catalyst_builder.plugin.g.dart`)
 10. Ask the user if the changes above should be commited with this message (or suggest a based on the commiting
