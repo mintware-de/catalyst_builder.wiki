@@ -22,7 +22,7 @@ This recipe is used for installing and set up the catalyst_builder dart package.
 // Create a new instance of the service container
 final container = ServiceContainer();
 // Register the services from our app
-container.use<pluginName>();
+container.use`<pluginName>`();
 // Boot the container
 container.boot();
 ```
