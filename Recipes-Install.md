@@ -18,22 +18,22 @@ This recipe is used for installing and set up the catalyst_builder dart package.
     - `import '<entrypointFile>.catalyst_builder.plugin.g.dart';`
 5. Add to the main method the annotation `@GenerateServiceContainerPlugin(pluginClassName: '<pluginName>')`
 6. Add this code directly at the beginning of the method:
-    ```
-    // Create a new instance of the service container
-    final container = ServiceContainer();
-    // Register the services from our app
-    container.use<pluginName>();
-    // Boot the container
-    container.boot();
-    ```
+```
+// Create a new instance of the service container
+final container = ServiceContainer();
+// Register the services from our app
+container.use<pluginName>();
+// Boot the container
+container.boot();
+```
 7. Run `dart analyze` to check if everything is ok
 8. Run `dart run build_runner build` to build the service container
 9. Ask the user if he wants to .gitignore the generated service container file (
    `<entrypointFile>.catalyst_builder.plugin.g.dart`)
 10. Ask the user if the changes above should be commited with this message (or suggest a based on the commiting
-    guidelines): 
-    ```plain
-   change: Added catalyst_builder for dependency injection
-   
-   documentation can be found here: https://github.com/mintware-de/catalyst_builder/wiki
-   ```
+    guidelines):
+```plain
+change: Added catalyst_builder for dependency injection
+
+documentation can be found here: https://github.com/mintware-de/catalyst_builder/wiki
+```
